@@ -1,0 +1,2 @@
+# ClaudeYek
+guvenli-okul
